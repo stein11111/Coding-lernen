@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1117">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Code Lernen">
+<title>Code Lernen – Python & C</title>
+<meta name="claude:search" content="Lern-App mit Kursen für die Programmiersprachen Python und C. Lektionen mit Erklärungen, Quiz und Code-Aufgaben, die direkt im Browser ausgeführt und automatisch geprüft werden. Dunkles, app-artiges Design mit Fortschritt, XP und Spickzettel.">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<div id="app"></div>
+<nav class="tabbar" id="tabbar">
+  <a href="#/" data-tab="home"><span>🏠</span>Start</a>
+  <a href="#/play/py" data-tab="play"><span>💻</span>Coden</a>
+  <a href="#/train" data-tab="train"><span>🎯</span>Training</a>
+  <a href="#/cheat/c" data-tab="cheat"><span>📋</span>Spickzettel</a>
+</nav>
+<div id="toast"></div>
+<script src="courses.js?v=1"></script>
+<script src="app.js?v=1"></script>
+</body>
+</html>
